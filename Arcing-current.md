@@ -1,0 +1,3 @@
+Arcing current is electricity damage crush. As any other crushing hit it can be applied via shoting weak spots or rolling crush chance.
+
+Arcing current deal damage to surrounding targets based on conductivity. Any damage that can crush can arc. Conductivity is determined by percent of total life pool taken as electricity crush damage. Conductivity lasts 45 seconds from first electricity crush. Each 1% of total life pool taken as electricity crush damage [adds]() 1.25% to arc damage. Base conductivity is 45%.

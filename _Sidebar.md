@@ -1,0 +1,7 @@
+### [Home](https://github.com/Use-your-imagination/LostConnection/wiki)
+### [Damage and damage types](https://github.com/Use-your-imagination/LostConnection/wiki/Damage-and-damage-types)
+* [Burn](https://github.com/Use-your-imagination/LostConnection/wiki/Burn)
+* [Crit](https://github.com/Use-your-imagination/LostConnection/wiki/Crit)
+* [Arcing current](https://github.com/Use-your-imagination/LostConnection/wiki/Arcing-current)
+* [Irradiation](https://github.com/Use-your-imagination/LostConnection/wiki/Irradiation)
+* [Swarm](https://github.com/Use-your-imagination/LostConnection/wiki/Swarm)
