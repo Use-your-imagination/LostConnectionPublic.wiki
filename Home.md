@@ -1,1 +1,1 @@
-Welcome to the LostConnectionPublic wiki!
+Welcome to the LostConnection wiki!
