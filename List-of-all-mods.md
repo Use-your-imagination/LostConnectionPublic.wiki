@@ -1,7 +1,6 @@
-### Personal modules
-
-* [[Overclocking|_Overclocking]]
-* [[Stable carapace|_Stable-carapace]]
+# Personal modules
+* ### [[Overclocking|_Overclocking]]
+* ## [[Stable carapace|_Stable-carapace]]
 * [[Light alloy|_Light-alloy]]
 * [[Advanced engineering|_Advanced-engineering]]
 * [[Last resort|_Last-resort]]
