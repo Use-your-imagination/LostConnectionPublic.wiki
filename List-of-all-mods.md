@@ -1,4 +1,4 @@
-### Personal modules:
+### Personal modules
 
 * [[Overclocking|_Overclocking]]
 * [[Stable carapace|_Stable-carapace]]
@@ -14,7 +14,7 @@
 * [[Swift burst|_Swift-burst]]
 * [[Heavy load|_Heavy-load]]
 
-### Weapon modules:
+### Weapon modules
 
 * [[Powder heavy|_Powder-heavy]]
 * [[Defined determination|_Defined-determination]]
