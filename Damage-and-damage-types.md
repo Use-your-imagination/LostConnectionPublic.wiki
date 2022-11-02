@@ -1,4 +1,8 @@
-In Lost Connection there are 2 damage signatures: Natural and Synthesized. All of 6 damage types falls into one of them. Each one has its own crushing hit:
+Damage is [[straight profit stat|Stat-calculation#Straight-profit-stats]].
+
+### Damage types
+
+There are 6 damage types. Each damage type has its own crushing hit:
 
 * Physical - [crit](#Crit)
 * Cold - [shatter](#Shatter)
