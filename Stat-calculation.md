@@ -6,8 +6,8 @@ Reverse profit formula: Final stat = ((base + add) / (1 + increased + ...) * ((1
 
 ### Straight profit stats
 
-Straight profit stats are stats which you preferably want to increase. I.e. [[Life|Life]], [[Energy shield|Energy-shield]], [[Damage|Damage-and-damage-types]]
+Straight profit stats are stats which you preferably want to increase. I.e. [[Life|]], [[Energy shield|Energy-shield]], [[Damage|Damage-and-damage-types]]
 
 ### Reverse profit stats
 
-Reverse profit stats are mostly rate stats (but not all). I.e. Cooldown rate, Energy shield recharge delay rate.
+Reverse profit stats are mostly rate stats (but not all). I.e. [[Cooldown rate|]], [[Energy shield recharge delay rate|Energy-shield#shield-types]].
