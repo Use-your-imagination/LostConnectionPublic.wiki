@@ -1,3 +1,0 @@
-Irradiation is radiation damage crush. As any other crushing hit it can be applied via shoting weak spots or rolling crush chance.
-
-Irradiation deal added damage based of initial crush damage straight to life ignoring energy shield. Also irradiation applies Irradiation weakness for 7.5 second. Irradiation weakness adds 1.5% to irradiation multiplier per 1% energy shield pool taken as initial crush damage. Base irradiation multiplier is 55%.
