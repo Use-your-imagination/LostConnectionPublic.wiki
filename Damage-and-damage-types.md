@@ -17,7 +17,7 @@ Crushing hit is "crit-like" mechanic. It can be triggered by chance or by striki
 
 ## Crit
 
-Critical hit deal [[additional|Stat-calculation#Raw-formulas]] damage to target equal to 75% of initial crush damage. Also crit applies Crit weakness for 15 second. Crit weakness [[adds|Stat-calculation#Raw-formulas]] 5% to crit multiplier per 1% total life pool taken as initial crush damage. 
+Critical hit deal 75% [[more|Stat-calculation#Raw-formulas]] damage. Also crit applies Crit weakness for 15 second. Crit weakness [[adds|Stat-calculation#Raw-formulas]] 5% to crit multiplier per 1% total life pool taken as initial crush damage. 
 
 ## Shatter 
 
