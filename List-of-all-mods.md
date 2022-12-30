@@ -17,4 +17,4 @@
 
 * ### [[Defined determination|_Defined-determination]]
 * ### [[Pure skill|_Pure-skill]]
-* ### [[Unstopable crush|_Unstopable-crush]]
+* ### [[Unstoppable crush|_Unstoppable-crush]]
