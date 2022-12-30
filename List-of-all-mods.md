@@ -5,6 +5,7 @@
 * ### [[Heavy load|_Heavy-load]]
 * ### [[Inner vessel|_Inner-vessel]]
 * ### [[Last resort|_Last-resort]]
+* ### [[Last test module|_Last-test-module]]
 * ### [[Light alloy|_Light-alloy]]
 * ### [[Lossless recycle|_Lossless-recycle]]
 * ### [[No retreat|_No-retreat]]
@@ -12,6 +13,7 @@
 * ### [[Reorder|_Reorder]]
 * ### [[Stable carapace|_Stable-carapace]]
 * ### [[Swift burst|_Swift-burst]]
+* ### [[The Mod|_The-Mod]]
 
 ## Weapon modules
 
