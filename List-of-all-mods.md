@@ -8,6 +8,7 @@
 * ### [[Light alloy|_Light-alloy]]
 * ### [[Lossless recycle|_Lossless-recycle]]
 * ### [[No retreat|_No-retreat]]
+* ### [[Overclocking|_Overclocking]]
 * ### [[Refined motion|_Refined-motion]]
 * ### [[Reorder|_Reorder]]
 * ### [[Stable carapace|_Stable-carapace]]
@@ -16,5 +17,6 @@
 ## Weapon modules
 
 * ### [[Defined determination|_Defined-determination]]
+* ### [[Powder heavy|_Powder-heavy]]
 * ### [[Pure skill|_Pure-skill]]
 * ### [[Unstoppable crush|_Unstoppable-crush]]
