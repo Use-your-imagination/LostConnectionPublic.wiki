@@ -13,6 +13,7 @@
 * ### [[Reorder|_Reorder]]
 * ### [[Stable carapace|_Stable-carapace]]
 * ### [[Swift burst|_Swift-burst]]
+* ### [[The Mod|_The-Mod]]
 
 ## Weapon modules
 
