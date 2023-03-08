@@ -27,4 +27,4 @@ Base stats:
 * Recharge delay rate 5 sec
 * Recharge rate 15%/s
 * Added shield effectiveness 130%
-* Recharge delay starts from first damage taken and won't override by consecutive hits. Recharge won't stop until enegy shield is full. Gain 10% increased damage resistance per second while energy shield is recharging.
+* Recharge delay starts from first damage taken and won't override by consecutive hits. Recharge won't stop until enegy shield is full. Gain 10% increased damage resistance per second while energy shield is recharging up to 100% increase.
