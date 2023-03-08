@@ -24,9 +24,7 @@ Base stats:
 
 ### Heavy shield
 Base stats:
+* Recharge delay rate 5 sec
 * Recharge rate 15%/s
 * Added shield effectiveness 130%
-* Recharge delay replaced with recharge pool. If any of pool is on shield will recharge. Pool will recharge untill its full or if its fully depleted. If pool gets depleted it goes to recharge delay. Pool recharge delay is affected by recharge delay modifiers. Damage dealed straight to energy shield only lowers pool too. 
-* Pool recharge delay rate 5 sec
-* Base pool 40%
-* Pool recharge rate 35%/s
+* Recharge delay starts from first damage taken and won't override by consecutive hits. Recharge won't stop until enegy shield is full. Gain 10% increased damage resistance per second while energy shield is recharging.
