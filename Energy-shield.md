@@ -19,6 +19,7 @@ Base stats:
 * Recharge delay rate 3.6 sec
 * Recharge rate 35%/s
 * Added shield effectiveness 100%
+* Grants energy regeneration based of current energy shield %. 0.1 per 1% of current energy shield.
 
 
 ### Heavy shield
