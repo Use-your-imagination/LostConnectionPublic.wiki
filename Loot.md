@@ -7,5 +7,5 @@ You can access it from inventory in "Loot" tab. From here you can select how to 
 * Completely random loot
 * Loot by type: weapon, module or weapon module
 * Loot by purpose: attack (direct damage enhance), survival (direct toughness enhance), utility (move speed, scrap/torqium find, etc), conductive (ability related) + loot by type
-* Known loot: only things you've seen
+* Known loot: only things you've seen this raid
 * Direct loot: directly loot specified item
